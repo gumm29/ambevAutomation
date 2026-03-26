@@ -1,9 +1,16 @@
-const { defineConfig } = require("cypress")
+const { defineConfig } = require("cypress");
 
 module.exports = defineConfig({
-  allowCypressEnv: false,
+  // allowCypressEnv: false,
+
   expose: {
-    webUrl: 'https://front.serverest.dev/',
-    apiUrl: 'https://front.serverest.dev/'
-  }
-})
+    webUrl: "https://front.serverest.dev/",
+    apiUrl: "https://serverest.dev",
+  },
+
+  e2e: {
+    setupNodeEvents(on, config) {
+      // implement node event listeners here
+    },
+  },
+});
