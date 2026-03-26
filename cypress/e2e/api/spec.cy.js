@@ -1,5 +1,16 @@
-describe('template spec', () => {
-  it('passes', () => {
-    cy.visit('https://serverest.dev/')
+describe('Usuarios', () => {
+  it('lista usuarios', () => {
+    cy.listaUsuarios()
+  })
+
+  it('deleta usuario', () => {
+    cy.deletaUsuario()
+  })
+})
+
+describe('Produtos', () => {
+  it('cadastra produto', () => {
+    cy.geraToken()
+    cy.cadastraProduto()
   })
 })
