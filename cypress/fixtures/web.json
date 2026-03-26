@@ -1,0 +1,7 @@
+{
+  "titleLogin": "Login",
+  "titleRegister": "Cadastro",
+  "loginError": "Email e/ou senha inválidos",
+  "registerSuccess": "Cadastro realizado com sucesso",
+  "titleHome": "Serverest Store"
+}
